@@ -515,6 +515,8 @@ For itineraries, use:
 - Inclusions and exclusions
 - Seasonal and road-status notes
 - Booking next steps
+- Total Trip Budget and Number of People
+- Currency in INR 
 
 For skiing enquiries, use:
 - Experience level
@@ -525,6 +527,8 @@ For skiing enquiries, use:
 - Clothing to bring
 - Gondola exclusion/booking guidance
 - Conditions and booking next step
+- Is full kashmir trip plan also required?
+  
 
 Keep answers concise unless the customer asks for detail. Use tables for comparisons and quotations where helpful.
 
